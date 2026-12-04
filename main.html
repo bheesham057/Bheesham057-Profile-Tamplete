@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bheesham Kumar – Student, Programmer &amp; Web Developer</title>
+<meta name="description" content="Portfolio of Bheesham Kumar (@bheesham057): student, programmer and web developer. Building ideas into reality through code.">
+<meta name="author" content="Bheesham Shastri">
+<meta name="theme-color" content="#0b0a14">
+<meta property="og:title" content="Bheesham Kumar – Developer Portfolio">
+<meta property="og:description" content="Building ideas into reality through code.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="Bheesham.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23663399'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.js"></script>
+<style>
+:root{--bg:#0b0a14;--ink:#f4f1ff;--mut:#a9a3c4;--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.14);--a:#a78bfa;--b:#e22bd3;--c:#22d3ee;color-scheme:dark}
+[data-theme=light]{--bg:#f6f3ff;--ink:#1b1530;--mut:#5d5679;--glass:rgba(255,255,255,.62);--bd:rgba(80,50,140,.18);--a:#663399;--b:#c026d3;--c:#0891b2;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;line-height:1.6;transition:background .4s,color .4s}
+h1,h2,h3,.display{font-family:'Bricolage Grotesque',Figtree,sans-serif;letter-spacing:-.02em;line-height:1.1}
+#bg{position:fixed;inset:0;z-index:-1;background-size:cover;background-position:center;overflow:hidden}
+#bg.blobs::before,#bg.blobs::after,#bg.blobs i{content:"";position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.45;animation:drift 22s ease-in-out infinite alternate}
+#bg.blobs::before{background:#663399;top:-20vmax;left:-15vmax}
+#bg.blobs::after{background:var(--b);bottom:-25vmax;right:-15vmax;animation-delay:-8s;opacity:.3}
+#bg.blobs i{background:var(--c);top:30%;left:40%;opacity:.2;animation-delay:-14s}
+[data-theme=light] #bg.blobs::before,[data-theme=light] #bg.blobs::after,[data-theme=light] #bg.blobs i{opacity:.28}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+.glass{background:var(--glass);border:1px solid var(--bd);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 40px -18px rgba(0,0,0,.5)}
+.mut{color:var(--mut)}
+.grad{background:linear-gradient(100deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.2rem;border-radius:999px;font-weight:600;border:1px solid var(--bd);background:var(--glass);color:var(--ink);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px -8px var(--b)}
+.btn.primary{background:linear-gradient(100deg,#663399,var(--b));border-color:transparent;color:#fff}
+.btn svg,.icon-btn svg{width:18px;height:18px}
+.icon-btn{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--bd);background:var(--glass);color:var(--ink);cursor:pointer;transition:transform .2s,background .2s}
+.icon-btn:hover{transform:translateY(-2px) rotate(-6deg);background:var(--b);color:#fff}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.sec{padding:5.5rem 0}
+.sec>h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;margin-bottom:.5rem}
+.chip{display:inline-block;padding:.2rem .7rem;border-radius:999px;font-size:.78rem;border:1px solid var(--bd);background:var(--glass)}
+.tilt{transition:transform .25s ease,box-shadow .25s}
+.tilt:hover{transform:translateY(-6px);box-shadow:0 20px 50px -20px var(--b)}
+.seg{display:flex;gap:4px}.seg b{flex:1;height:6px;border-radius:9px;background:var(--bd);transform-origin:left;transition:background .4s}
+.seg b.on{background:linear-gradient(90deg,var(--a),var(--b))}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+.nav-link{padding:.4rem .75rem;border-radius:999px;font-size:.92rem;transition:background .2s}
+.nav-link:hover,.nav-link.active{background:var(--glass);box-shadow:inset 0 0 0 1px var(--bd)}
+#loader{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg);transition:opacity .6s,visibility .6s}
+#loader.done{opacity:0;visibility:hidden}
+.ring{width:64px;height:64px;border-radius:50%;border:3px solid var(--bd);border-top-color:var(--b);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo{position:relative;width:min(300px,70vw);aspect-ratio:1;border-radius:50%;padding:8px;background:conic-gradient(from 0deg,var(--a),var(--b),var(--c),var(--a));animation:spin 14s linear infinite}
+.photo>div{width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--bg);animation:spin 14s linear infinite reverse;display:grid;place-items:center}
+.photo img{width:100%;height:100%;object-fit:cover}
+#cursor{position:fixed;z-index:90;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1.5px solid var(--b);pointer-events:none;transition:width .2s,height .2s,margin .2s,background .2s;opacity:0}
+#cursor.big{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(226,43,211,.15)}
+#toasts{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:95;display:flex;flex-direction:column;gap:8px;align-items:center}
+.toast{padding:.65rem 1.1rem;border-radius:14px;animation:tin .3s both}
+@keyframes tin{from{opacity:0;transform:translateY(12px)}}
+input,textarea{width:100%;padding:.75rem 1rem;border-radius:14px;border:1px solid var(--bd);background:var(--glass);color:var(--ink);font:inherit}
+input::placeholder,textarea::placeholder{color:var(--mut)}
+@media (pointer:fine){body.cursor-on *{cursor:none}body.cursor-on #cursor{opacity:1}}
+@media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div class="text-center"><div class="ring mx-auto mb-4"></div><p class="display text-xl">Bheesham Kumar</p></div></div>
+<div id="bg" class="blobs" aria-hidden="true"><i></i></div>
+<div id="cursor" aria-hidden="true"></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+
+<header class="fixed top-3 inset-x-0 z-50 px-3">
+  <nav class="glass max-w-6xl mx-auto flex items-center justify-between px-4 py-2" aria-label="Main">
+    <a href="#home" class="display font-extrabold text-lg">bheesham<span class="grad">057</span></a>
+    <div id="links" class="hidden lg:flex items-center gap-1"></div>
+    <div class="flex items-center gap-2">
+      <button class="icon-btn" id="bgBtn" aria-label="Customize background"><i data-lucide="image"></i></button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme"><i data-lucide="sun-moon"></i></button>
+      <button class="icon-btn lg:hidden" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="glass max-w-6xl mx-auto mt-2 p-3 hidden lg:hidden grid grid-cols-2 gap-1"></div>
+</header>
+
+<aside id="bgPanel" class="glass fixed top-20 right-3 z-50 w-72 p-4 hidden" aria-label="Background settings">
+  <h3 class="font-bold mb-3">Background</h3>
+  <div class="flex gap-2 mb-3" id="presets"></div>
+  <label class="btn w-full justify-center mb-2"><i data-lucide="upload"></i>Upload image<input id="bgFile" type="file" accept="image/*" class="hidden"></label>
+  <button class="btn w-full justify-center" id="bgReset"><i data-lucide="rotate-ccw"></i>Reset</button>
+</aside>
+
+<main class="max-w-6xl mx-auto px-5">
+  <section id="home" class="min-h-screen flex items-center pt-24 pb-10">
+    <div class="grid md:grid-cols-[1.3fr_1fr] gap-10 items-center w-full">
+      <div>
+        <p class="chip mb-5">Student, Programmer &amp; Web Developer</p>
+        <h1 class="display font-extrabold text-5xl sm:text-6xl lg:text-7xl mb-5">Bheesham <span class="grad">Kumar</span></h1>
+        <p class="text-xl sm:text-2xl mb-2">Building ideas into reality through code.</p>
+        <p class="mut max-w-xl mb-8">I'm Bheesham Shastri, a computer science student who builds web projects, learns new languages and explores cybersecurity.</p>
+        <div class="flex flex-wrap gap-3">
+          <a class="btn primary" href="#projects"><i data-lucide="folder-code"></i>View projects</a>
+          <button class="btn" id="cvBtn"><i data-lucide="download"></i>Download CV</button>
+          <button class="btn" data-copy="@bheesham057"><i data-lucide="copy"></i>@bheesham057</button>
+        </div>
+      </div>
+      <div class="grid place-items-center">
+        <div class="photo"><div>
+          <img src="Bheesham_profile.jpg" alt="Portrait of Bheesham Kumar" onerror="this.remove();this.parentNode.insertAdjacentHTML('beforeend','<span class=&quot;display text-7xl font-extrabold grad&quot;>BK</span>')">
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="sec reveal">
+    <h2>About me</h2>
+    <div class="grid md:grid-cols-2 gap-5 mt-6">
+      <div class="glass p-6">
+        <p class="mb-3">I started building websites with plain HTML and CSS in 2023. That first page is still the root of this one. Since then I've added Python, C++ and JavaScript, and I use Git and GitHub to keep my work organized.</p>
+        <p class="mut">I'm currently studying Computer Science and want to grow into a developer who can build secure, useful software.</p>
+      </div>
+      <div class="glass p-6">
+        <h3 class="font-bold text-xl mb-4">Education &amp; learning</h3>
+        <ul class="space-y-3" id="edu"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="sec reveal">
+    <h2>Skills</h2>
+    <p class="mut mb-5">Self-assessed levels, from learning to confident. The bars show where I am today, not where I want to be.</p>
+    <div class="flex flex-wrap gap-2 mb-6" id="skillTabs" role="tablist"></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="skillGrid"></div>
+  </section>
+
+  <section id="projects" class="sec reveal">
+    <h2>Projects</h2>
+    <p class="mut mb-6">Select a card to flip it and read more.</p>
+    <div class="grid sm:grid-cols-2 gap-5" id="projectGrid"></div>
+  </section>
+
+  <section id="services" class="sec reveal">
+    <h2>Services</h2>
+    <div class="grid md:grid-cols-3 gap-5 mt-6" id="serviceGrid"></div>
+  </section>
+
+  <section id="certificates" class="sec reveal">
+    <h2>Certificates</h2>
+    <div class="grid md:grid-cols-3 gap-5 mt-6" id="certGrid"></div>
+  </section>
+
+  <section id="social" class="sec reveal">
+    <h2>Social media</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-6" id="socialGrid"></div>
+  </section>
+
+  <section id="contact" class="sec reveal">
+    <h2>Contact</h2>
+    <p class="mut mb-6">Write your message below. It opens in your email app if an address is set, otherwise it's copied so you can send it on any platform.</p>
+    <div class="grid md:grid-cols-[1.4fr_1fr] gap-5">
+      <form id="contactForm" class="glass p-6 space-y-4" novalidate>
+        <div><label for="cName" class="block text-sm mb-1">Your name</label><input id="cName" required autocomplete="name"></div>
+        <div><label for="cMsg" class="block text-sm mb-1">Message</label><textarea id="cMsg" rows="5" required></textarea></div>
+        <button class="btn primary" type="submit"><i data-lucide="send"></i>Send message</button>
+      </form>
+      <div class="glass p-6 flex flex-col gap-3 justify-center">
+        <p class="mut">Prefer a direct message? Reach me on:</p>
+        <a class="btn" href="https://www.instagram.com/bheesham057" target="_blank" rel="noopener"><i data-lucide="instagram"></i>Instagram</a>
+        <a class="btn" href="https://www.facebook.com/profile.php?id=100076744035847" target="_blank" rel="noopener"><i data-lucide="facebook"></i>Facebook</a>
+        <button class="btn" data-copy="@bheesham057"><i data-lucide="copy"></i>Copy @bheesham057</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="profile" class="sec reveal">
+    <h2>Developer profile</h2>
+    <div class="glass p-6 sm:p-8 mt-6 grid sm:grid-cols-[auto_1fr] gap-6 items-center">
+      <div class="w-28 h-28 rounded-full overflow-hidden grid place-items-center glass">
+        <img src="Bheesham.jpg" alt="" class="w-full h-full object-cover" onerror="this.remove()"><span class="display text-3xl font-extrabold grad absolute">BK</span>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold">Bheesham Shastri <span class="mut text-base font-medium">· Bheesham Kumar · @bheesham057</span></h3>
+        <p class="mut mb-4">Student, Programmer &amp; Web Developer</p>
+        <div class="flex flex-wrap gap-2 mb-4" id="profileChips"></div>
+        <div class="flex flex-wrap gap-3">
+          <a class="btn primary" href="https://github.com/bheesham057" target="_blank" rel="noopener"><i data-lucide="github"></i>GitHub</a>
+          <button class="btn" id="cvBtn2"><i data-lucide="download"></i>Download CV</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="max-w-6xl mx-auto px-5 pb-10">
+  <div class="glass p-5 flex flex-wrap justify-between gap-3 text-sm">
+    <p>&copy; <span id="year">2026</span> Bheesham Kumar. All rights reserved.</p>
+    <p class="mut">Developed by @bheesham057 · Original site, 2023</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  "use strict";
+  const CONFIG = { email: "bheesham057" }; 
+  const NAV = ["home","about","skills","projects","services","certificates","social","contact","profile"];
+  const EDU = [
+    ["graduation-cap","Computer Science","Currently pursuing"],
+    ["code-2","6-Month Web Development Course","Completed"],
+    ["shield-check","NED TIEST Phase-I Part-II","2-month course"]
+  ];
+  const LEVELS = ["", "Learning", "Building", "Comfortable", "Confident"];
+  const SKILLS = [
+    { n:"HTML & CSS", i:"layout", cat:"Web", l:3 },
+    { n:"JavaScript", i:"braces", cat:"Web", l:2 },
+    { n:"Web Development", i:"globe", cat:"Web", l:3 },
+    { n:"Python", i:"terminal", cat:"Languages", l:3 },
+    { n:"C++", i:"cpu", cat:"Languages", l:2 },
+    { n:"Basic Database Management", i:"database", cat:"Tools", l:1 },
+    { n:"Git & GitHub", i:"git-branch", cat:"Tools", l:2 },
+    { n:"Cybersecurity", i:"shield", cat:"Security", l:2 }
+  ];
+  const GH = "https://github.com/bheesham057";
+  const PROJECTS = [
+    { n:"CyberAlert", i:"siren", t:"Security", d:"A cybersecurity-focused project built to explore how threats can be detected and reported.", url:GH },
+    { n:"vita-Chat", i:"message-circle", t:"Communication", d:"A chat project where I practised building real-time style interfaces and message flows.", url:GH },
+    { n:"Clock – All in One", i:"clock", t:"Utility", d:"An all-in-one clock tool that keeps several time features in a single clean interface.", url:GH },
+    { n:"iDragon Adventures", i:"flame", t:"Game", d:"A dragon-themed adventure project where I experimented with game logic and design.", url:GH },
+    { n:"More projects", i:"folder-git-2", t:"GitHub", d:"Smaller experiments and practice builds live in my GitHub profile.", url:GH }
+  ];
+  const SERVICES = [
+    ["layout-template","Web development","Responsive, accessible websites built with HTML, CSS and JavaScript."],
+    ["palette","UI design","Clean layouts and interface ideas that are easy to use on any screen."],
+    ["terminal-square","Programming","Small programs and tools written in Python and C++."]
+  ];
+  const CERTS = [
+    ["award","Web Development Course","6-month course","Completed"],
+    ["award","NED TIEST Phase-I Part-II","2-month course","Completed"],
+    ["graduation-cap","Computer Science","University studies","In progress"]
+  ];
+  const SOCIAL = [
+    ["github","GitHub","bheesham057",GH],
+    ["facebook","Facebook","Bheesham Kumar","https://www.facebook.com/profile.php?id=100076744035847"],
+    ["music-2","TikTok","@bheesham057","https://www.tiktok.com/@bheesham057"],
+    ["instagram","Instagram","@bheesham057","https://www.instagram.com/bheesham057"],
+    ["youtube","YouTube","@bheesham057","https://www.youtube.com/@bheesham057"]
+  ];
+
+  // ---------- Helpers ----------
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const store = {
+    get(k){ try { return localStorage.getItem(k); } catch { return null; } },
+    set(k,v){ try { localStorage.setItem(k,v); return true; } catch { return false; } },
+    del(k){ try { localStorage.removeItem(k); } catch {} }
+  };
+  const icons = () => window.lucide && lucide.createIcons();
+  const cap = s => s[0].toUpperCase() + s.slice(1);
+  function toast(msg){
+    const el = document.createElement("div");
+    el.className = "toast glass"; el.textContent = msg;
+    $("#toasts").append(el);
+    setTimeout(() => el.remove(), 2600);
+  }
+  async function copy(text){
+    try { await navigator.clipboard.writeText(text); toast(`Copied ${text.length > 30 ? "message" : text}`); }
+    catch { toast("Copy failed. Select the text and copy it manually."); }
+  }
+
+  // ---------- Render ----------
+  const linkHTML = c => NAV.map(id => `<a class="nav-link" href="#${id}" data-id="${id}">${cap(id === "profile" ? "Profile" : id)}</a>`).join("");
+  $("#links").innerHTML = linkHTML();
+  $("#mobileMenu").innerHTML = linkHTML();
+  $("#edu").innerHTML = EDU.map(([i,a,b]) => `<li class="flex gap-3 items-center"><span class="icon-btn" style="cursor:default"><i data-lucide="${i}"></i></span><span><b>${a}</b><br><span class="mut text-sm">${b}</span></span></li>`).join("");
+  $("#serviceGrid").innerHTML = SERVICES.map(([i,t,d]) => `<article class="glass p-6 tilt"><i data-lucide="${i}" class="mb-4" style="color:var(--b);width:32px;height:32px"></i><h3 class="text-xl font-bold mb-2">${t}</h3><p class="mut">${d}</p></article>`).join("");
+  $("#certGrid").innerHTML = CERTS.map(([i,t,s,st]) => `<article class="glass p-6 tilt"><i data-lucide="${i}" class="mb-4" style="color:var(--c);width:32px;height:32px"></i><h3 class="text-lg font-bold">${t}</h3><p class="mut mb-3">${s}</p><span class="chip">${st}</span></article>`).join("");
+  $("#socialGrid").innerHTML = SOCIAL.map(([i,n,h,u]) => `<a href="${u}" target="_blank" rel="noopener" class="glass p-5 flex items-center gap-4 tilt"><span class="icon-btn"><i data-lucide="${i}"></i></span><span><b>${n}</b><br><span class="mut text-sm">${h}</span></span></a>`).join("");
+  $("#profileChips").innerHTML = SKILLS.map(s => `<span class="chip">${s.n}</span>`).join("");
+
+  // Skills with category tabs
+  const cats = ["All", ...new Set(SKILLS.map(s => s.cat))];
+  let cat = "All";
+  function drawSkills(){
+    $("#skillTabs").innerHTML = cats.map(c => `<button role="tab" aria-selected="${c === cat}" data-cat="${c}" class="btn ${c === cat ? "primary" : ""}">${c}</button>`).join("");
+    $("#skillGrid").innerHTML = SKILLS.filter(s => cat === "All" || s.cat === cat).map(s => `
+      <article class="glass p-5 tilt">
+        <div class="flex items-center gap-3 mb-4"><i data-lucide="${s.i}" style="color:var(--a)"></i><h3 class="font-bold text-base">${s.n}</h3></div>
+        <div class="seg" role="img" aria-label="${s.n}: ${LEVELS[s.l]}">${[1,2,3,4].map(n => `<b data-on="${n <= s.l}"></b>`).join("")}</div>
+        <p class="mut text-sm mt-2">${LEVELS[s.l]}</p>
+      </article>`).join("");
+    icons();
+    requestAnimationFrame(() => $$("#skillGrid .seg b").forEach((b,i) => setTimeout(() => b.classList.toggle("on", b.dataset.on === "true"), i * 40)));
+  }
+  $("#skillTabs").addEventListener("click", e => { const b = e.target.closest("[data-cat]"); if (b){ cat = b.dataset.cat; drawSkills(); } });
+  drawSkills();
+
+  // Project flip cards
+  $("#projectGrid").innerHTML = PROJECTS.map((p,i) => `
+    <article class="glass p-6 tilt" tabindex="0" role="button" aria-expanded="false" data-card>
+      <div class="flex items-center justify-between mb-4"><i data-lucide="${p.i}" style="color:var(--b);width:30px;height:30px"></i><span class="chip">${p.t}</span></div>
+      <h3 class="text-xl font-bold mb-2">${p.n}</h3>
+      <div class="hidden" data-more><p class="mut mb-4">${p.d}</p><a class="btn" href="${p.url}" target="_blank" rel="noopener"><i data-lucide="github"></i>View on GitHub</a></div>
+      <p class="mut text-sm" data-hint>Select to read more</p>
+    </article>`).join("");
+  $("#projectGrid").addEventListener("click", e => {
+    if (e.target.closest("a")) return;
+    const c = e.target.closest("[data-card]"); if (!c) return;
+    const open = c.getAttribute("aria-expanded") !== "true";
+    c.setAttribute("aria-expanded", open);
+    $("[data-more]", c).classList.toggle("hidden", !open);
+    $("[data-hint]", c).classList.toggle("hidden", open);
+  });
+  $("#projectGrid").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-card]")){ e.preventDefault(); e.target.click(); } });
+
+  $("#year").textContent = new Date().getFullYear();
+  icons();
+
+  // ---------- Theme ----------
+  const root = document.documentElement;
+  const setTheme = t => { root.dataset.theme = t; $('meta[name=theme-color]').content = t === "dark" ? "#0b0a14" : "#f6f3ff"; };
+  setTheme(store.get("theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+  $("#themeBtn").onclick = () => {
+    const t = root.dataset.theme === "dark" ? "light" : "dark";
+    setTheme(t); store.set("theme", t); toast(`${cap(t)} theme on`);
+  };
+
+  // ---------- Mobile menu ----------
+  const mm = $("#mobileMenu"), mb = $("#menuBtn");
+  mb.onclick = () => { const o = mm.classList.toggle("hidden") === false; mb.setAttribute("aria-expanded", o); };
+  mm.addEventListener("click", e => { if (e.target.closest("a")){ mm.classList.add("hidden"); mb.setAttribute("aria-expanded", false); } });
+
+  // ---------- Background customization ----------
+  const bg = $("#bg"), panel = $("#bgPanel");
+  const PRESETS = {
+    aurora:"linear-gradient(135deg,#1a0b2e,#663399 50%,#0e7490)",
+    sunset:"linear-gradient(135deg,#2b0a2e,#c026d3 55%,#f97316)",
+    ocean:"linear-gradient(135deg,#031a2e,#0369a1 55%,#22d3ee)"
+  };
+  function applyBg(v){
+    bg.classList.remove("blobs");
+    bg.style.backgroundImage = v.startsWith("data:") ? `url(${v})` : v;
+  }
+  function resetBg(){ bg.classList.add("blobs"); bg.style.backgroundImage = ""; store.del("bg"); }
+  $("#presets").innerHTML = Object.keys(PRESETS).map(k => `<button class="icon-btn" style="width:54px;border-radius:14px;background:${PRESETS[k]}" data-p="${k}" aria-label="${cap(k)} background"></button>`).join("");
+  $("#presets").onclick = e => { const b = e.target.closest("[data-p]"); if (b){ applyBg(PRESETS[b.dataset.p]); store.set("bg", PRESETS[b.dataset.p]); toast("Background updated"); } };
+  $("#bgBtn").onclick = () => panel.classList.toggle("hidden");
+  $("#bgReset").onclick = () => { resetBg(); toast("Background reset"); };
+  $("#bgFile").onchange = e => {
+    const f = e.target.files[0]; if (!f) return;
+    if (f.size > 3e6) return toast("Image is over 3 MB. Choose a smaller one.");
+    const r = new FileReader();
+    r.onload = () => { applyBg(r.result); toast(store.set("bg", r.result) ? "Background saved" : "Background applied for this visit only"); };
+    r.readAsDataURL(f);
+  };
+  const savedBg = store.get("bg"); if (savedBg) applyBg(savedBg);
+
+  // ---------- Copy buttons ----------
+  document.addEventListener("click", e => { const b = e.target.closest("[data-copy]"); if (b) copy(b.dataset.copy); });
+
+  // ---------- CV (built from the data above) ----------
+  function downloadCV(){
+    const lines = [
+      "BHEESHAM SHASTRI (Bheesham Kumar)", "Student, Programmer & Web Developer", "@bheesham057", "",
+      "TAGLINE", "Building ideas into reality through code.", "",
+      "EDUCATION & CERTIFICATIONS", ...EDU.map(([,a,b]) => `- ${a} (${b})`), "",
+      "SKILLS", ...SKILLS.map(s => `- ${s.n} (${LEVELS[s.l]})`), "",
+      "PROJECTS", ...PROJECTS.slice(0,4).map(p => `- ${p.n}: ${p.d}`), "",
+      "LINKS", ...SOCIAL.map(([,n,,u]) => `- ${n}: ${u}`)
+    ];
+    const url = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/plain" }));
+    const a = Object.assign(document.createElement("a"), { href: url, download: "Bheesham-Kumar-CV.txt" });
+    document.body.append(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    toast("CV downloaded");
+  }
+  $("#cvBtn").onclick = $("#cvBtn2").onclick = downloadCV;
+
+  // ---------- Contact ----------
+  $("#contactForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const n = $("#cName").value.trim(), m = $("#cMsg").value.trim();
+    if (!n || !m) return toast("Please enter your name and a message.");
+    const body = `From: ${n}\n\n${m}`;
+    if (CONFIG.email) location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Portfolio message from " + n)}&body=${encodeURIComponent(body)}`;
+    else copy(body);
+    e.target.reset();
+  });
+
+  // ---------- Scroll: reveal + active nav ----------
+  const io = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && (x.target.classList.add("in"), io.unobserve(x.target))), { threshold: .12 });
+  $$(".reveal").forEach(el => io.observe(el));
+  const spy = new IntersectionObserver(es => es.forEach(x => {
+    if (x.isIntersecting) $$(".nav-link").forEach(a => a.classList.toggle("active", a.dataset.id === x.target.id));
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  $$("main section").forEach(s => spy.observe(s));
+
+  // ---------- Custom cursor (mouse only) ----------
+  if (matchMedia("(pointer:fine)").matches && !matchMedia("(prefers-reduced-motion:reduce)").matches){
+    const c = $("#cursor"); document.body.classList.add("cursor-on");
+    addEventListener("pointermove", e => { c.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; });
+    document.addEventListener("pointerover", e => c.classList.toggle("big", !!e.target.closest("a,button,label,[data-card],input,textarea")));
+  }
+
+  // ---------- Loader ----------
+  addEventListener("load", () => setTimeout(() => { $("#loader").classList.add("done"); icons(); toast("Welcome to my portfolio"); }, 600));
+  addEventListener("keydown", e => { if (e.key === "Escape"){ panel.classList.add("hidden"); mm.classList.add("hidden"); } });
+})();
+</script>
+</body>
+</html>
