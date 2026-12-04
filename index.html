@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.1/dist/umd/lucide.min.js"></script>
 <style>
 :root{--bg:#0b0a14;--ink:#f4f1ff;--mut:#a9a3c4;--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.14);--a:#a78bfa;--b:#e22bd3;--c:#22d3ee;color-scheme:dark}
 [data-theme=light]{--bg:#f6f3ff;--ink:#1b1530;--mut:#5d5679;--glass:rgba(255,255,255,.62);--bd:rgba(80,50,140,.18);--a:#663399;--b:#c026d3;--c:#0891b2;color-scheme:light}
@@ -110,7 +110,7 @@ input::placeholder,textarea::placeholder{color:var(--mut)}
       </div>
       <div class="grid place-items-center">
         <div class="photo"><div>
-          <img src="Bheesham_profile.jpg" alt="Portrait of Bheesham Kumar" onerror="this.remove();this.parentNode.insertAdjacentHTML('beforeend','<span class=&quot;display text-7xl font-extrabold grad&quot;>BK</span>')">
+          <img src="bheesham-profile.jpg" alt="Portrait of Bheesham Kumar" onerror="this.remove();this.parentNode.insertAdjacentHTML('beforeend','<span class=&quot;display text-7xl font-extrabold grad&quot;>BK</span>')">
         </div></div>
       </div>
     </div>
@@ -180,7 +180,7 @@ input::placeholder,textarea::placeholder{color:var(--mut)}
     <h2>Developer profile</h2>
     <div class="glass p-6 sm:p-8 mt-6 grid sm:grid-cols-[auto_1fr] gap-6 items-center">
       <div class="w-28 h-28 rounded-full overflow-hidden grid place-items-center glass">
-        <img src="Bheesham.jpg" alt="" class="w-full h-full object-cover" onerror="this.remove()"><span class="display text-3xl font-extrabold grad absolute">BK</span>
+        <img src="bheesham-profile.jpg" alt="" class="w-full h-full object-cover" onerror="this.remove()"><span class="display text-3xl font-extrabold grad absolute">BK</span>
       </div>
       <div>
         <h3 class="text-2xl font-bold">Bheesham Shastri <span class="mut text-base font-medium">· Bheesham Kumar · @bheesham057</span></h3>
@@ -257,7 +257,7 @@ input::placeholder,textarea::placeholder{color:var(--mut)}
     set(k,v){ try { localStorage.setItem(k,v); return true; } catch { return false; } },
     del(k){ try { localStorage.removeItem(k); } catch {} }
   };
-  const icons = () => window.lucide && lucide.createIcons();
+  const icons = () => { try { lucide.createIcons(); } catch (err) { console.error("Lucide error:", err); } };
   const cap = s => s[0].toUpperCase() + s.slice(1);
   function toast(msg){
     const el = document.createElement("div");
