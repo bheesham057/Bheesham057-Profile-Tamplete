@@ -16,7 +16,25 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.1/dist/umd/lucide.min.js"></script>
+<!-- <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.1/dist/umd/lucide.min.js"></script> -->
+<script>
+(function () {
+  var urls = [
+    "https://cdn.jsdelivr.net/npm/lucide@0.263.1/dist/umd/lucide.min.js",
+    "https://unpkg.com/lucide@0.263.1/dist/umd/lucide.min.js",
+    "https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.js"
+  ];
+  function load(i) {
+    if (i >= urls.length) { console.error("Lucide: all sources failed"); return; }
+    var s = document.createElement("script");
+    s.src = urls[i];
+    s.onload = function () { window.lucide && lucide.createIcons(); };
+    s.onerror = function () { console.warn("Lucide failed:", urls[i]); load(i + 1); };
+    document.head.appendChild(s);
+  }
+  load(0);
+})();
+</script>
 <style>
 :root{--bg:#0b0a14;--ink:#f4f1ff;--mut:#a9a3c4;--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.14);--a:#a78bfa;--b:#e22bd3;--c:#22d3ee;color-scheme:dark}
 [data-theme=light]{--bg:#f6f3ff;--ink:#1b1530;--mut:#5d5679;--glass:rgba(255,255,255,.62);--bd:rgba(80,50,140,.18);--a:#663399;--b:#c026d3;--c:#0891b2;color-scheme:light}
@@ -179,9 +197,10 @@ input::placeholder,textarea::placeholder{color:var(--mut)}
   <section id="profile" class="sec reveal">
     <h2>Developer profile</h2>
     <div class="glass p-6 sm:p-8 mt-6 grid sm:grid-cols-[auto_1fr] gap-6 items-center">
-      <div class="w-28 h-28 rounded-full overflow-hidden grid place-items-center glass">
-        <img src="bheesham-profile.jpg" alt="" class="w-full h-full object-cover" onerror="this.remove()"><span class="display text-3xl font-extrabold grad absolute">BK</span>
-      </div>
+<div class="relative w-28 h-28 rounded-full overflow-hidden glass">
+  <span class="absolute inset-0 grid place-items-center display text-3xl font-extrabold grad">BK</span>
+  <img src="bheesham-profile.jpg" alt="Bheesham Kumar" class="relative w-full h-full object-cover" onerror="this.remove()">
+</div>
       <div>
         <h3 class="text-2xl font-bold">Bheesham Shastri <span class="mut text-base font-medium">· Bheesham Kumar · @bheesham057</span></h3>
         <p class="mut mb-4">Student, Programmer &amp; Web Developer</p>
